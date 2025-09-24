@@ -1,0 +1,6 @@
+numpy
+scipy
+playsound
+dlib
+imutils
+opencv-python

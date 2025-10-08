@@ -21,9 +21,11 @@ it triggers an alarm to warn the driver. This helps prevent accidents caused by 
 - `venv/` — Virtual environment (optional).
 
 ## Setup Instructions
-1. Make sure Python 3.x is installed.
-2. Install dependencies:
+
 ```bash
+1. Make sure Python 3.x is installed.
+
+2. Install dependencies:
 pip install -r requirements.txt
  
 3.Ensure all files (.py, .dat, .xml, .wav) are in the same project folder.
